@@ -1,0 +1,95 @@
+# Vim 9.1 generó este archivo "viminfo".
+# Puede editarlo, ¡sólo si tiene cuidado!
+
+# Viminfo version
+|1,4
+
+# Valor de 'encoding' cuando se escribió este archivo
+*encoding=utf-8
+
+
+# hlsearch on (H) or off (h):
+~H
+# Última cadena de sustitución:
+$
+
+# Historia de Línea de órdenes (de lo más nuevo a lo más antiguo):
+:wq
+|2,0,1755880492,,"wq"
+:q
+|2,0,1755880430,,"q"
+
+# Historia de Cadena de búsqueda (de lo más nuevo a lo más antiguo):
+? @$
+|2,1,1755880237,,"@$"
+
+# Historia de Expresión (de lo más nuevo a lo más antiguo):
+
+# Historia de Línea de entrada (de lo más nuevo a lo más antiguo):
+
+# Historia de Línea de depuración (de lo más nuevo a lo más antiguo):
+
+# Registros:
+
+# Marcas en el archivo:
+'0  8  31  /etc/yum.repos.d/local.repo
+|4,48,8,31,1755880492,"/etc/yum.repos.d/local.repo"
+'1  1  0  /mnt/media.repo
+|4,49,1,0,1755880430,"/mnt/media.repo"
+'2  8  0  /etc/yum.repos.d
+|4,50,8,0,1755880240,"/etc/yum.repos.d"
+'3  1  0  /etc/yum.repos.d/redhat.repo
+|4,51,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+
+# Lista de saltos (el más reciente va primero):
+-'  8  31  /etc/yum.repos.d/local.repo
+|4,39,8,31,1755880492,"/etc/yum.repos.d/local.repo"
+-'  1  0  /etc/yum.repos.d/local.repo
+|4,39,1,0,1755880453,"/etc/yum.repos.d/local.repo"
+-'  1  0  /mnt/media.repo
+|4,39,1,0,1755880430,"/mnt/media.repo"
+-'  1  0  /mnt/media.repo
+|4,39,1,0,1755880430,"/mnt/media.repo"
+-'  8  0  /etc/yum.repos.d
+|4,39,8,0,1755880240,"/etc/yum.repos.d"
+-'  8  0  /etc/yum.repos.d
+|4,39,8,0,1755880240,"/etc/yum.repos.d"
+-'  8  0  /etc/yum.repos.d
+|4,39,8,0,1755880240,"/etc/yum.repos.d"
+-'  8  0  /etc/yum.repos.d
+|4,39,8,0,1755880240,"/etc/yum.repos.d"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+-'  1  0  /etc/yum.repos.d/redhat.repo
+|4,39,1,0,1755826679,"/etc/yum.repos.d/redhat.repo"
+
+# Historia de las marcas en los archivos (de la más reciente a la más antigua):
+
+> /etc/yum.repos.d/local.repo
+	*	1755880490	0
+	"	8	31
+	^	8	32
+	.	8	31
+	+	11	29
+	+	2	31
+	+	8	31
+
+> /mnt/media.repo
+	*	1755880398	0
+	"	1	0
+
+> /etc/yum.repos.d/redhat.repo
+	*	1755826674	0
+	"	1	0
